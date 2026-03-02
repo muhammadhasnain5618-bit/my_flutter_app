@@ -1,0 +1,45 @@
+name: phobia
+description: "Phobia Router - safe routing based on phobias (Booking-style UI)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  http: ^1.2.2
+
+  # Maps
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  shared_preferences: ^2.2.3
+  crypto: ^3.0.3
+  # Location + heading
+  geolocator: ^13.0.2
+  flutter_compass: ^0.8.1
+  supabase_flutter: ^2.0.0
+  app_links: ^6.0.0
+  # Optional (you already have it). Keep for future advanced permission flows.
+  permission_handler: ^11.3.1
+  
+  # Voice navigation
+  flutter_tts: ^3.8.1
+
+  # Stripe payments
+  flutter_stripe: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
